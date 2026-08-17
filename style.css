@@ -1,0 +1,209 @@
+/* Define Variables for M Volt Branding */
+:root {
+    --primary-grey: #4A4A4A;      /* Dark Grey from the logo M */
+    --accent-yellow: #FFB700;     /* Bright Yellow/Orange from the lightning bolt */
+    --background-light: #F8F F8F; /* Light background for clean look */
+    --text-dark: #333;
+    --section-bg: #EFEFEF;        /* Slight contrast for service section */
+}
+
+/* Base Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* A more professional font stack */
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Header/Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: white;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-name {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo-m {
+    color: var(--primary-grey);
+    font-size: 32px;
+}
+
+.logo-volt {
+    color: var(--accent-yellow);
+    font-style: normal;
+    font-weight: 900;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: var(--primary-grey);
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--accent-yellow);
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: var(--primary-grey); /* Use the dark grey as the base */
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    /* In a real site, you'd add a background image here with an overlay */
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-section p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-yellow);
+    color: var(--primary-grey); /* Text should be dark for contrast */
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.2em;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+    background-color: #f7a800; /* Slightly darker orange on hover */
+    transform: translateY(-2px);
+}
+
+/* Content Sections */
+.content-section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.content-section h2 {
+    color: var(--primary-grey);
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    border-bottom: 4px solid var(--accent-yellow);
+    display: inline-block;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+}
+
+/* Services Detail Layout (Grid) */
+.services-container {
+    background-color: var(--section-bg);
+}
+
+.service-detail {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transition: box-shadow 0.3s;
+    border-top: 5px solid var(--accent-yellow); /* Highlight service */
+}
+
+.service-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-card h3 {
+    color: var(--primary-grey);
+    font-size: 1.5em;
+    margin-top: 0;
+}
+
+/* Area Section */
+.area-section {
+    background-color: white;
+}
+
+.areas-list {
+    margin-top: 30px;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.areas-list span {
+    display: inline-block;
+    background-color: var(--primary-grey);
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-grey);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 1em;
+}
+
+footer a {
+    color: var(--accent-yellow);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Basic Responsiveness */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding-bottom: 10px;
+    }
+    .navbar nav {
+        margin-top: 10px;
+    }
+    .navbar nav a {
+        margin: 0 8px;
+        font-size: 0.9em;
+    }
+    .hero-section h1 {
+        font-size: 2.5em;
+    }
+    .service-detail {
+        grid-template-columns: 1fr;
+    }
+}
