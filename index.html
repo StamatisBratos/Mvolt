@@ -12,88 +12,166 @@
             <span class="logo-m">M</span><span class="logo-volt">VOLT</span>
         </div>
         <nav>
-            <a href="#services">Services</a>
-            <a href="#commissioning">Commissioning & Advisory</a>
-            <a href="#areas">Service Areas</a>
-            <a href="#contact">Contact</a>
+            <a href="#services" data-en="Services" data-el="Υπηρεσίες">Services</a>
+            <a href="#commissioning" data-en="Commissioning & Advisory" data-el="Commissioning & Συμβουλευτική">Commissioning & Advisory</a>
+            <a href="#areas" data-en="Service Areas" data-el="Περιοχές Κάλυψης">Service Areas</a>
+            <a href="#contact" data-en="Contact" data-el="Επικοινωνία">Contact</a>
+            
+            <!-- Language Switcher Control -->
+            <div class="lang-switch">
+                <button id="btn-en" class="lang-btn active" onclick="setLanguage('en')">EN</button>
+                <span class="lang-divider">|</span>
+                <button id="btn-el" class="lang-btn" onclick="setLanguage('el')">EL</button>
+            </div>
         </nav>
     </header>
 
     <main class="hero-section">
-        <h1>HIGH-VOLTAGE RELIABILITY. <br> ENGINEERED FOR GREECE.</h1>
-        <p>Specialized HV Consulting, Electromechanical Design, BESS/PV Commissioning, and E/M Advisory for Hospitality & Critical Infrastructure in Thessaloniki and Corfu.</p>
-        <a href="#contact" class="cta-button">Secure Your System</a>
+        <h1 data-en="HIGH-VOLTAGE RELIABILITY. <br> ENGINEERED FOR GREECE." 
+            data-el="ΑΞΙΟΠΙΣΤΙΑ ΥΨΗΛΗΣ ΤΑΣΗΣ. <br> ΜΗΧΑΝΙΚΗ ΜΕ ΕΔΡΑ ΤΗΝ ΕΛΛΑΔΑ.">
+            HIGH-VOLTAGE RELIABILITY. <br> ENGINEERED FOR GREECE.
+        </h1>
+        <p data-en="Specialized HV Consulting, Electromechanical Design, BESS/PV Commissioning, and E/M Advisory for Hospitality & Critical Infrastructure in Thessaloniki and Corfu."
+           data-el="Εξειδικευμένες Συμβουλευτικές Υπηρεσίες Υψηλής Τάσης, Η/Μ Μελέτες, Commissioning BESS/Φ/Β, και Επίβλεψη Η/Μ σε Ξενοδοχειακές & Κρίσιμες Υποδομές σε Θεσσαλονίκη και Κέρκυρα.">
+            Specialized HV Consulting, Electromechanical Design, BESS/PV Commissioning, and E/M Advisory for Hospitality & Critical Infrastructure in Thessaloniki and Corfu.
+        </p>
+        <a href="#contact" class="cta-button" data-en="Secure Your System" data-el="Επικοινωνήστε Μαζί μας">Secure Your System</a>
     </main>
 
     <!-- Core Engineering Services -->
     <section id="services" class="content-section services-container">
-        <h2>CORE ENGINEERING SERVICES</h2>
+        <h2 data-en="CORE ENGINEERING SERVICES" data-el="ΒΑΣΙΚΕΣ ΥΠΗΡΕΣΙΕΣ ΜΗΧΑΝΙΚΟΥ">CORE ENGINEERING SERVICES</h2>
         
         <div class="service-detail">
             <div class="service-card">
-                <h3>⚡️ Lightning Protection Study</h3>
-                <p>Comprehensive risk assessment and design of <strong>Lightning Protection Systems (LPS)</strong> for substations, industrial facilities, and large commercial buildings. We ensure compliance with <strong>IEC/IEEE standards</strong> to safeguard assets against direct strikes and resulting surges.</p>
+                <h3 data-en="⚡️ Lightning Protection Study" data-el="⚡️ Μελέτη Αντικεραυνικής Προστασίας">⚡️ Lightning Protection Study</h3>
+                <p data-en="Comprehensive risk assessment and design of <strong>Lightning Protection Systems (LPS)</strong> for substations, industrial facilities, and large commercial buildings. We ensure compliance with <strong>IEC/IEEE standards</strong> to safeguard assets against direct strikes and resulting surges."
+                   data-el="Ολοκληρωμένη εκτίμηση κινδύνου και σχεδιασμός <strong>Συστημάτων Αντικεραυνικής Προστασίας (ΣΑΠ)</strong> για υποσταθμούς, βιομηχανικές εγκαταστάσεις και μεγάλα κτίρια. Εξασφαλίζουμε συμμόρφωση με πρότυπα <strong>IEC/IEEE</strong>.">
+                    Comprehensive risk assessment and design of <strong>Lightning Protection Systems (LPS)</strong> for substations, industrial facilities, and large commercial buildings. We ensure compliance with <strong>IEC/IEEE standards</strong> to safeguard assets against direct strikes and resulting surges.
+                </p>
             </div>
+
             <div class="service-card">
-                <h3>🛡️ Insulation Coordination</h3>
-                <p>In-depth analysis and simulation using tools like PSCAD/EMTP to determine <strong>optimal insulation levels (BIL)</strong> for transformers, switchgear, and cables. This is crucial for mitigating <strong>transient overvoltages</strong> from switching and lightning, extending equipment life and reliability.</p>
+                <h3 data-en="🛡️ Insulation Coordination" data-el="🛡️ Συντονισμός Μόνωσης">🛡️ Insulation Coordination</h3>
+                <p data-en="In-depth analysis and simulation using tools like PSCAD/EMTP to determine <strong>optimal insulation levels (BIL)</strong> for transformers, switchgear, and cables. This is crucial for mitigating <strong>transient overvoltages</strong> from switching and lightning."
+                   data-el="Ανάλυση και προσομοίωση μέσω εργαλείων PSCAD/EMTP για τον υπολογισμό <strong>βέλτιστων επιπέδων μόνωσης (BIL)</strong> σε μετασχηματιστές, πίνακα μέσης τάσης και καλώδια, περιορίζοντας τις μεταβατικές υπερτάσεις.">
+                    In-depth analysis and simulation using tools like PSCAD/EMTP to determine <strong>optimal insulation levels (BIL)</strong> for transformers, switchgear, and cables. This is crucial for mitigating <strong>transient overvoltages</strong> from switching and lightning.
+                </p>
             </div>
             
             <div class="service-card">
-                <h3>📐 Electromechanical Designs</h3>
-                <p>Turnkey detailed design and engineering for HV/MV substations, renewable energy grid connections, and industrial power distribution systems. Our designs prioritize safety, efficiency, and seamless grid integration.</p>
+                <h3 data-en="📐 Electromechanical Designs" data-el="📐 Ηλεκτρομηχανολογικές Μελέτες">📐 Electromechanical Designs</h3>
+                <p data-en="Turnkey detailed design and engineering for HV/MV substations, renewable energy grid connections, and industrial power distribution systems. Our designs prioritize safety, efficiency, and seamless grid integration."
+                   data-el="Πλήρεις ηλεκτρομηχανολογικές μελέτες για Υποσταθμούς ΥΤ/ΜΤ, συνδέσεις έργων ΑΠΕ στο δίκτυο και βιομηχανικά συστήματα διανομής ισχύος, με έμφαση στην ασφάλεια και την αποδοτικότητα.">
+                    Turnkey detailed design and engineering for HV/MV substations, renewable energy grid connections, and industrial power distribution systems. Our designs prioritize safety, efficiency, and seamless grid integration.
+                </p>
             </div>
             
             <div class="service-card">
-                <h3>💡 High-Voltage Consulting (HV)</h3>
-                <p>Strategic advisory services covering grid code compliance, system feasibility studies, technical due diligence, and modernization planning for large-scale energy projects.</p>
+                <h3 data-en="💡 High-Voltage Consulting (HV)" data-el="💡 Συμβουλευτική Υψηλής Τάσης (HV)">💡 High-Voltage Consulting (HV)</h3>
+                <p data-en="Strategic advisory services covering grid code compliance, system feasibility studies, technical due diligence, and modernization planning for large-scale energy projects."
+                   data-el="Στρατηγικές συμβουλευτικές υπηρεσίες για συμμόρφωση με τον Κώδικα Δικτύου, μελέτες βιωσιμότητας, τεχνικό έλεγχο (Due Diligence) και εκσυγχρονισμό ενεργειακών έργων μεγάλης κλίμακας.">
+                    Strategic advisory services covering grid code compliance, system feasibility studies, technical due diligence, and modernization planning for large-scale energy projects.
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- NEW SECTION: Commissioning & Technical Advisory -->
+    <!-- Commissioning & Technical Advisory -->
     <section id="commissioning" class="content-section commissioning-container">
-        <h2>COMMISSIONING & TECHNICAL ADVISORY</h2>
-        <p class="section-subtitle">Delivering rigorous quality oversight, performance verification, and compliance across energy assets and complex hospitality infrastructures.</p>
+        <h2 data-en="COMMISSIONING & TECHNICAL ADVISORY" data-el="COMMISSIONING & ΤΕΧΝΙΚΗ ΣΥΜΒΟΥΛΕΥΤΙΚΗ">COMMISSIONING & TECHNICAL ADVISORY</h2>
+        <p class="section-subtitle" 
+           data-en="Delivering rigorous quality oversight, performance verification, and compliance across energy assets and complex hospitality infrastructures."
+           data-el="Παροχή αυστηρής επίβλεψης ποιότητας, επαλήθευσης απόδοσης και συμμόρφωσης σε ενεργειακές εγκαταστάσεις και σύνθετες ξενοδοχειακές υποδομές.">
+            Delivering rigorous quality oversight, performance verification, and compliance across energy assets and complex hospitality infrastructures.
+        </p>
         
         <div class="service-detail">
             <div class="service-card">
-                <h3>🔋 Energy Systems Commissioning (BESS, PV, HV)</h3>
-                <p>End-to-end testing, pre-commissioning, and full site acceptance testing (SAT) for <strong>Battery Energy Storage Systems (BESS)</strong>, <strong>Solar PV plants</strong>, and <strong>HV/MV Substations</strong>. We guarantee smooth grid synchronization, optimal performance, and grid code compliance.</p>
+                <h3 data-en="🔋 Energy Systems Commissioning (BESS, PV, HV)" data-el="🔋 Commissioning Ενεργειακών Συστημάτων (BESS, Φ/Β, ΥΤ)">🔋 Energy Systems Commissioning (BESS, PV, HV)</h3>
+                <p data-en="End-to-end testing, pre-commissioning, and full site acceptance testing (SAT) for <strong>Battery Energy Storage Systems (BESS)</strong>, <strong>Solar PV plants</strong>, and <strong>HV/MV Substations</strong>."
+                   data-el="Δοκιμές, προ-θέση σε λειτουργία και πλήρεις δοκιμές παραλαβής (SAT) για <strong>Συστήματα Αποθήκευσης (BESS)</strong>, <strong>Φωτοβολταϊκά Πάρκα</strong> και <strong>Υποσταθμούς ΥΤ/ΜΤ</strong>.">
+                    End-to-end testing, pre-commissioning, and full site acceptance testing (SAT) for <strong>Battery Energy Storage Systems (BESS)</strong>, <strong>Solar PV plants</strong>, and <strong>HV/MV Substations</strong>.
+                </p>
             </div>
 
             <div class="service-card">
-                <h3>🏢 Hospitality E/M Infrastructure Oversight</h3>
-                <p>Tailored technical consulting for luxury resorts and hospitality developments. We oversee complex Electromechanical (E/M) installations, ensuring energy efficiency, uninterruptible power supply (UPS), and operational continuity during peak resort operations.</p>
+                <h3 data-en="🏢 Hospitality E/M Infrastructure Oversight" data-el="🏢 Επίβλεψη Η/Μ Υποδομών Φιλοξενίας">🏢 Hospitality E/M Infrastructure Oversight</h3>
+                <p data-en="Tailored technical consulting for luxury resorts and hospitality developments. We oversee complex Electromechanical (E/M) installations, ensuring energy efficiency and operational continuity."
+                   data-el="Εξειδικευμένες τεχνικές συμβουλές για ξενοδοχειακά συγκροτήματα & resorts. Επιβλέπουμε σύνθετες Η/Μ εγκαταστάσεις εξασφαλίζοντας ενεργειακή αποδοτικότητα και αδιάλειπτη λειτουργία.">
+                    Tailored technical consulting for luxury resorts and hospitality developments. We oversee complex Electromechanical (E/M) installations, ensuring energy efficiency and operational continuity.
+                </p>
             </div>
 
             <div class="service-card">
-                <h3>🏗️ Construction Phase E/M Consulting</h3>
-                <p>On-site owner representation and technical supervision throughout the construction phase. We audit contractor execution, verify E/M installation quality, troubleshoot design deviations early, and keep projects on schedule and within technical specification.</p>
+                <h3 data-en="🏗️ Construction Phase E/M Consulting" data-el="🏗️ Τεχνικός Σύμβουλος Φάσης Κατασκευής">🏗️ Construction Phase E/M Consulting</h3>
+                <p data-en="On-site owner representation and technical supervision throughout the construction phase. We audit contractor execution, verify E/M installation quality, and troubleshoot design deviations."
+                   data-el="Τεχνική επίβλεψη και εκπροσώπηση κυρίου του έργου στη φάση κατασκευής. Ελέγχουμε την ποιότητα των Η/Μ εγκαταστάσεων και επιλύουμε τεχνικές αποκλίσεις έγκαιρα.">
+                    On-site owner representation and technical supervision throughout the construction phase. We audit contractor execution, verify E/M installation quality, and troubleshoot design deviations.
+                </p>
             </div>
 
             <div class="service-card">
-                <h3>📋 Quality, Compliance & Audit</h3>
-                <p>Rigorous technical due diligence, quality control audits, and international standard compliance checks (IEC, IEEE, ISO). We safeguard your capital investment by ensuring all installed systems meet safety, efficiency, and regulatory benchmarks.</p>
+                <h3 data-en="📋 Quality, Compliance & Audit" data-el="📋 Ποιότητα, Συμμόρφωση & Τεχνικός Έλεγχος">📋 Quality, Compliance & Audit</h3>
+                <p data-en="Rigorous technical due diligence, quality control audits, and international standard compliance checks (IEC, IEEE, ISO). We safeguard your capital investment."
+                   data-el="Αυστηροί τεχνικοί έλεγχοι (Due Diligence), έλεγχοι ποιότητας και πιστοποίηση συμμόρφωσης με διεθνή πρότυπα (IEC, IEEE, ISO) για τη διασφάλιση της επένδυσής σας.">
+                    Rigorous technical due diligence, quality control audits, and international standard compliance checks (IEC, IEEE, ISO). We safeguard your capital investment.
+                </p>
             </div>
         </div>
     </section>
 
     <!-- Service Areas -->
     <section id="areas" class="content-section area-section">
-        <h2>SERVING THESSALONIKI & CORFU</h2>
-        <p>Expert local knowledge combined with international engineering standards ensures your critical projects in Northern and Western Greece are delivered with maximum reliability.</p>
+        <h2 data-en="SERVING THESSALONIKI & CORFU" data-el="ΠΕΡΙΟΧΕΣ ΔΡΑΣΤΗΡΙΟΠΟΙΗΣΗΣ: ΘΕΣΣΑΛΟΝΙΚΗ & ΚΕΡΚΥΡΑ">SERVING THESSALONIKI & CORFU</h2>
+        <p data-en="Expert local knowledge combined with international engineering standards ensures your critical projects in Northern and Western Greece are delivered with maximum reliability."
+           data-el="Η τοπική γνώση σε συνδυασμό με διεθνή πρότυπα μηχανικής εγγυώνται την εκτέλεση των έργων σας στη Βόρεια και Δυτική Ελλάδα με μέγιστη αξιοπιστία.">
+            Expert local knowledge combined with international engineering standards ensures your critical projects in Northern and Western Greece are delivered with maximum reliability.
+        </p>
         <div class="areas-list">
-            <span>📍 Thessaloniki Region (Macedonia)</span>
-            <span>📍 Corfu & Ionian Islands (Ionia)</span>
+            <span data-en="📍 Thessaloniki Region (Macedonia)" data-el="📍 Περιοχή Θεσσαλονίκης (Μακεδονία)">📍 Thessaloniki Region (Macedonia)</span>
+            <span data-en="📍 Corfu & Ionian Islands (Ionia)" data-el="📍 Κέρκυρα & Ιόνια Νησιά">📍 Corfu & Ionian Islands (Ionia)</span>
         </div>
     </section>
 
     <!-- Footer -->
     <footer id="contact">
-        <p>Ready to power up your project with precision engineering? <strong>Contact M Volt today.</strong></p>
+        <p data-en="Ready to power up your project with precision engineering? <strong>Contact M Volt today.</strong>"
+           data-el="Έτοιμοι να αναβαθμίσετε το έργο σας με μηχανική ακριβείας; <strong>Επικοινωνήστε με την M Volt.</strong>">
+            Ready to power up your project with precision engineering? <strong>Contact M Volt today.</strong>
+        </p>
         <p>Email: <a href="mailto:stamatis.bratos@outlook.com">stamatis.bratos@outlook.com</a></p>
         <p>&copy; 2026 M Volt Consulting. All rights reserved.</p>
     </footer>
+
+    <!-- Instant Language Switcher Script -->
+    <script>
+        function setLanguage(lang) {
+            // Update active state of buttons
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-el').classList.toggle('active', lang === 'el');
+            
+            // Switch HTML lang attribute
+            document.documentElement.lang = lang;
+
+            // Find all elements with data attributes and swap content
+            const elements = document.querySelectorAll('[data-en]');
+            elements.forEach(el => {
+                const text = el.getAttribute(`data-${lang}`);
+                if (text) {
+                    el.innerHTML = text;
+                }
+            });
+
+            // Save user preference
+            localStorage.setItem('mvolt_lang', lang);
+        }
+
+        // Restore user language preference on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('mvolt_lang') || 'en';
+            setLanguage(savedLang);
+        });
+    </script>
 </body>
 </html>
