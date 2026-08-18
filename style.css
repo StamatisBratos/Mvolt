@@ -1,3 +1,236 @@
+/* Define Variables for M Volt Branding */
+:root {
+    --primary-grey: #4A4A4A;      /* Dark Grey from the logo M */
+    --accent-yellow: #FFB700;     /* Bright Yellow/Orange from the lightning bolt */
+    --background-light: #F8F8F8; /* Fixed color code */
+    --text-dark: #333;
+    --section-bg: #EFEFEF;        /* Slight contrast for service section */
+}
+
+/* Base Styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Header/Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: white;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-name {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo-m {
+    color: var(--primary-grey);
+    font-size: 32px;
+}
+
+.logo-volt {
+    color: var(--accent-yellow);
+    font-style: normal;
+    font-weight: 900;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: var(--primary-grey);
+    margin-left: 20px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--accent-yellow);
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: var(--primary-grey);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-section h1 {
+    font-size: 3.2em;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-section p {
+    font-size: 1.25em;
+    margin-bottom: 40px;
+    font-weight: 300;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-yellow);
+    color: var(--primary-grey);
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.2em;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+    background-color: #f7a800;
+    transform: translateY(-2px);
+}
+
+/* Content Sections */
+.content-section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.content-section h2 {
+    color: var(--primary-grey);
+    font-size: 2.3em;
+    margin-bottom: 15px;
+    border-bottom: 4px solid var(--accent-yellow);
+    display: inline-block;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.section-subtitle {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1em;
+    color: #666;
+}
+
+/* Services Layout */
+.services-container {
+    background-color: var(--section-bg);
+}
+
+.commissioning-container {
+    background-color: white;
+}
+
+.service-detail {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto 0 auto;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    transition: box-shadow 0.3s, transform 0.2s;
+    border-top: 5px solid var(--accent-yellow);
+}
+
+.commissioning-container .service-card {
+    background-color: var(--section-bg);
+}
+
+.service-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transform: translateY(-3px);
+}
+
+.service-card h3 {
+    color: var(--primary-grey);
+    font-size: 1.35em;
+    margin-top: 0;
+}
+
+/* Area Section */
+.area-section {
+    background-color: #f0f3f5;
+}
+
+.areas-list {
+    margin-top: 30px;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.areas-list span {
+    display: inline-block;
+    background-color: var(--primary-grey);
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-grey);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 1em;
+}
+
+footer a {
+    color: var(--accent-yellow);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding-bottom: 15px;
+    }
+    .navbar nav {
+        margin-top: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .navbar nav a {
+        margin: 5px 10px;
+        font-size: 0.9em;
+    }
+    .hero-section h1 {
+        font-size: 2.2em;
+    }
+    .service-detail {
+        grid-template-columns: 1fr;
+    }
 /* Language Switcher Button Styles */
 .lang-switch {
     display: inline-flex;
